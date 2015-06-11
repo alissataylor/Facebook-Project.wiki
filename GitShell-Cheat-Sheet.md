@@ -18,7 +18,7 @@ _cd .\_
 
 ### Checking the Status of your Files
 
-_git status
+_git status_
 > This command tells you what branch you are on, and what status your files are in.
 
      Example: git status
