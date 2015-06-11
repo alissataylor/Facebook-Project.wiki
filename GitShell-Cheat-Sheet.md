@@ -48,7 +48,7 @@ _git add "file"_
              Changes to be committed:
              new file: README
 
->If you want to reverse the process you just did (unstage a file) then use the command _git reset HEAD "file"_. You can also modify files that have already been staged, when running a _git status_ they will show up as modified, but still in staging and ready to be committed.
+>If you want to reverse the process you just did (unstage a file) then use the command _git reset HEAD "file"_. You can also modify files that have already been staged, when running a _git status_ they will show up as modified. After the file is modified, you will need to re add it to staging using _git add "file"_.
 
 
 
