@@ -26,7 +26,14 @@ _git status_
               Your branch is up-to-date with 'origin/Alissa'
               nothing to commit, working directory clean.
 
-_This example means that there are no tracked or modified files_
+>The above example means that there are no tracked or modified files.
+
+>When using git status you may also see 'untracked files' These are files that you have made changes to, but have not committed.
+
+     Example: git status
+              on branch Alissa
+              Untracked files:
+              Readme 
 
 ### Committing
 
