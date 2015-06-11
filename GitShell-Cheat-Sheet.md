@@ -35,5 +35,9 @@ _git status_
               Untracked files:
               Readme 
 
+### Tracking/Staging Files
+
+_git add_
+
 ### Committing
 
