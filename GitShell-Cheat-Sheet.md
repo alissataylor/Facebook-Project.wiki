@@ -16,6 +16,15 @@ _cd git_
 _cd .\_
 > (hit the tab button here) you can then keep pressing the tab button to finish off your path, it will cycle through what is in that location, you can then pick your final portion of the path > C:\Users\YourName\Git\Facebook-Project
 
+### Checking the Status of your Files
+
+_git status
+> This command tells you what branch you are on, and what status your files are in.
+
+     Example: git status
+              On branch Alissa
+              Your branch is up-to-date with 'origin/Alissa'
+              nothing to commit, working directory clean.
 
 ### Committing
 
