@@ -37,7 +37,20 @@ _git status_
 
 ### Tracking/Staging Files
 
-_git add_
+_git add <file>_
+
+>This command allows you to add your modified files to git's staging area (the holding area for files that are ready to be committed).
+
+    Example: git add README
+
+             git status
+             on branch Alissa
+             Changes to be committed:
+             new file: README
+
+>If you want to reverse the process you just did (unstage a file) then use the command _git reset HEAD <file>_
+
+
 
 ### Committing
 
