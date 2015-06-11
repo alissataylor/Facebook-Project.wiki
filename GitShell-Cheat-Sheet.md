@@ -5,7 +5,7 @@
 _cd_
 > When opening gitshell and starting your project, you need to tell gitshell where your files are, the command cd (change directory) does this.
 
-    Example:  C:\Users\john.martin\git\MyCoolProject123
+    Example:  C:\Users\user.name\git\MyCoolProject123
 
 _cd .._
 > This backs you up in your file path so that you can tell cmd line where your git files are > C:\Users\YourName)
@@ -22,8 +22,8 @@ _git status_
 > This command tells you what branch you are on, and what status your files are in.
 
      Example: git status
-              On branch Alissa
-              Your branch is up-to-date with 'origin/Alissa'
+              On branch Master
+              Your branch is up-to-date with 'origin/Master'
               nothing to commit, working directory clean.
 
 >The above example means that there are no tracked or modified files.
@@ -31,7 +31,7 @@ _git status_
 >When using git status you may also see 'untracked files' These are files that you have made changes to, but have not committed.
 
      Example: git status
-              on branch Alissa
+              on branch Master
               Untracked files:
               Readme 
 
@@ -44,7 +44,7 @@ _git add "file"_
     Example: git add README
 
              git status
-             on branch Alissa
+             on branch Master
              Changes to be committed:
              new file: README
 
