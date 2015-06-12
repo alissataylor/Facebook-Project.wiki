@@ -1,4 +1,4 @@
-### Directory Setup
+## Directory Setup
 
 **cd**
 
