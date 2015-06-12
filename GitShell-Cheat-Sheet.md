@@ -33,24 +33,16 @@ _git status_
 
 >The above example means that there are no tracked or modified files.
 
->When using git status you may also see 'untracked files' These are files that you have made changes to, but have not committed.
+>When using git status you may also see 'Untracked files' These are files that you have made changes to, but have not committed.
 
      Example: git status
               on branch Master
               Untracked files:
               Readme 
 
->You may see 'Changes not staged for commit'.
-     Example: git status
-              on branch Master
-              Changes not staged for commit:
-              Readme 
+>You may also see 'Changes not staged for commit'. 
 
 >Lastly, you can see 'Changes to be committed'.
-    Example: git status
-              on branch Master
-              Changes to be committed:
-              Readme 
 
 
 ### Tracking/Staging Files
