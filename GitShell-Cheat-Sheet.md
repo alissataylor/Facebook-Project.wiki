@@ -40,9 +40,9 @@ _git status_
               Untracked files:
               Readme 
 
->You may also see 'Changes not staged for commit'. These are files that you have made changes to, but have not added to the tracking/staging area.
+>You may also see 'Changes not staged for commit' or 'Changed but no updated'. These are files that you have made changes to, but have not added to the tracking/staging area.
 
->Lastly, you can see 'Changes to be committed'. These are files that you have made changes to, and have added to the tracking/staging area.
+>Lastly, you may see 'Changes to be committed'. These are files that you have made changes to, and have added to the tracking/staging area.
 
 
 ### Tracking/Staging Files
@@ -58,9 +58,18 @@ _git add "file"_
              Changes to be committed:
              new file: README
 
+_git add ._ or _git add -A_ or _git add --all_  
+
+>When working with multiple files, you can add them all to the staging area at one time using the -A or --all options. 
+
 _git reset HEAD "file"_
 >If you want to reverse the process you just did (unstage a file) then use the command above. You can also modify files that have already been staged, when running a _git status_ they will show up as modified. After the file is modified, you will need to re add it to staging using _git add "file"_.
 
 
 
 ### Committing
+
+>Once a file or file(s) have been added to the staging location, they are ready to be committed so Git can track the changes. 
+
+     Example: git commit 
+              
