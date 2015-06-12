@@ -65,9 +65,13 @@ _git add --all_  <br>
 >When working with multiple files, you can add them all to the staging area at one time using the -A or --all options. The _git add ._ command does the same thing, it will stage all new and modified.
 
 _git reset_
+_git reset "file"_
 
-_git reset HEAD "file"_
->If you want to reverse the process you just did (unstage files) then use the command above. You can modify files that have already been staged, when running a _git status_ they will show up as modified. After the file is modified, you will need to re add it to staging using _git add "file"_.
+>If you want to reverse the process you just did (unstage files) then use the command above. You can modify files that have already been staged, when running a _git status_ they will show up as modified. After the file is unstaged, you will need to re add it to staging using _git add "file"_.    
+
+    Example: git reset README
+             Unstaged changes after reset:
+             RADME.md
 
 _git reset ._
 >Again, you can use the "." to signify that you want to unstage all currently staged files.
