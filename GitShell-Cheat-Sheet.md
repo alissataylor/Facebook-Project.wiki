@@ -18,7 +18,7 @@ _cd .\_
 
 
 _Changing the Git Shell "start in" directory_
-> If you are using the Git Shell provided by the GitHub for Windows application, Git Shell will navigate to a folder you specify on start up.  This is done by modifying the "Clone Path" field inside of the GitHub for Windows application. 
+> If you are using the Git Shell provided by the GitHub for Windows application, Git Shell will navigate to a folder you specify on start up.  This is done by modifying the "Clone Path" field inside of the GitHub for Windows Options menu. 
 
 
 ### Checking the Status of your Files
