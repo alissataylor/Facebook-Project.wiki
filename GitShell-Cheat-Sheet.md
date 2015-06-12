@@ -18,7 +18,7 @@ _cd .\_
 
 
 _Changing the Git Shell "start in" directory_
-> If you are using the Git Shell provided by the GitHub for Windows application, Git Shell will navigate to a folder you specify on start up.  This is done by modifying the "Clone Path" field inside of the GitHub for Windows Options menu. 
+> If you are using the Git Shell provided by the GitHub for Windows application, Git Shell will navigate to a folder you specify on start up.  This is done by modifying the "Clone Path" field inside of the GitHub for Windows options menu. 
 
 
 ### Checking the Status of your Files
@@ -40,6 +40,19 @@ _git status_
               Untracked files:
               Readme 
 
+>You may see 'Changes not staged for commit'.
+     Example: git status
+              on branch Master
+              Changes not staged for commit:
+              Readme 
+
+>Lastly, you can see 'Changes to be committed'.
+    Example: git status
+              on branch Master
+              Changes to be committed:
+              Readme 
+
+
 ### Tracking/Staging Files
 
 _git add "file"_
@@ -53,7 +66,8 @@ _git add "file"_
              Changes to be committed:
              new file: README
 
->If you want to reverse the process you just did (unstage a file) then use the command _git reset HEAD "file"_. You can also modify files that have already been staged, when running a _git status_ they will show up as modified. After the file is modified, you will need to re add it to staging using _git add "file"_.
+_git reset HEAD "file"_
+>If you want to reverse the process you just did (unstage a file) then use the command above. You can also modify files that have already been staged, when running a _git status_ they will show up as modified. After the file is modified, you will need to re add it to staging using _git add "file"_.
 
 
 
