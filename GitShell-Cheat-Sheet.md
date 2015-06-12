@@ -58,14 +58,20 @@ _git add "file"_
              Changes to be committed:
              new file: README
 
-_git add ._ or _git add -A_ or _git add --all_  
+_git add ._ <br>
+_git add -A_ <br>
+_git add --all_  <br>
 
->When working with multiple files, you can add them all to the staging area at one time using the -A or --all options. 
+>When working with multiple files, you can add them all to the staging area at one time using the -A or --all options. The _git add ._ command does the same thing, it will stage all new and modified files in the current branch.
 
 _git reset HEAD "file"_
 >If you want to reverse the process you just did (unstage a file) then use the command above. You can also modify files that have already been staged, when running a _git status_ they will show up as modified. After the file is modified, you will need to re add it to staging using _git add "file"_.
 
+_git reset ._
+>Again, you can use the "." to signify that you want to unstage all currently staged files.
 
+_git reset --hard_ 
+>The command _git reset_ by itself does not undo any modifications to the file contents. It simply removes them from Git's staging area. If you want to roll back changes to the file contents, this can be done using the _git reset --hard_ option.
 
 ### Committing
 
