@@ -17,7 +17,7 @@ _cd .\_
 > (hit the tab button here) you can then keep pressing the tab button to finish off your path, it will cycle through what is in that location, you can then pick your final portion of the path > C:\Users\YourName\Git\Facebook-Project
 
 
-**Changing the Git Shell "start in" directory**
+_Changing the Git Shell "start in" directory
  
 > If you are using the Git Shell provided by the GitHub for Windows application, Git Shell will navigate to a folder you specify on start up.  This is done by modifying the "Clone Path" field inside of the GitHub for Windows application. 
 
