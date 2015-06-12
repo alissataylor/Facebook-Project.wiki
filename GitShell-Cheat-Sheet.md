@@ -62,7 +62,7 @@ _git add ._ <br>
 _git add -A_ <br>
 _git add --all_  <br>
 
->When working with multiple files, you can add them all to the staging area at one time using the -A or --all options. The _git add ._ command does the same thing, it will stage all new and modified files in the current branch.
+>When working with multiple files, you can add them all to the staging area at one time using the -A or --all options. The _git add ._ command does the same thing, it will stage all new and modified.
 
 _git reset_
 
