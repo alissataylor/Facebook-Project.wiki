@@ -1,9 +1,9 @@
-## Directory Setup
+### Directory Setup
 
 **cd**
 
 _cd_
-> When opening gitshell and starting your project, you need to tell gitshell where your files are, the command cd (change directory) does this.
+> When opening gitshell and starting your project, you need to tell Git Shell where your files are, the command cd (change directory) does this.
 
     Example:  C:\Users\user.name\git\MyCoolProject123
 
@@ -15,6 +15,11 @@ _cd git_
 
 _cd .\_
 > (hit the tab button here) you can then keep pressing the tab button to finish off your path, it will cycle through what is in that location, you can then pick your final portion of the path > C:\Users\YourName\Git\Facebook-Project
+
+
+**Changing the Git Shell & Git Bash start in directory**
+
+If you are using the Git Shell provided by the GitHub for Windows application, Git Shell will navigate to a folder you specify on start up. This is done by modifying the "Clone Path" field inside of the GitHub for Windows application. 
 
 ### Checking the Status of your Files
 
@@ -53,4 +58,3 @@ _git add "file"_
 
 
 ### Committing
-
