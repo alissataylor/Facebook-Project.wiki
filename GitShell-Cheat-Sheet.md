@@ -82,7 +82,10 @@ _git reset --hard_
 ### Committing
 
 _git commit_
-Once a file or file(s) have been added to the staging location, they are ready to be committed so Git can track the changes. 
+>Once a file or file(s) have been added to the staging location, they are ready to be committed so Git can track the changes. 
+
+_git commit -m "example text"_
+>Git requires a comment be made with each commit so you and others have some context for what is in the commit. 
 
      Example: git commit -m "my example message"
               [Master] my example message
