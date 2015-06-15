@@ -3,7 +3,7 @@
 **cd**
 
 _cd_
-> When opening gitshell and starting your project, you need to tell Git Shell where your files are, the command cd (change directory) does this.
+> When opening gitshell and starting your project, you need to tell Git Shell where your files are, the command `cd` (change directory) does this.
 
     Example:  C:\Users\user.name\git\MyCoolProject123
 
@@ -33,16 +33,16 @@ _git status_
 
 >The above example means that there are no tracked or modified files.
 
->When using git status you may also see 'Untracked files'. These are new files that have been newly added too the Git project.
+>When using git status you may also see `Untracked files`. These are new files that have been newly added too the Git project.
 
      Example: git status
               on branch Master
               Untracked files:
               Readme 
 
->You may also see 'Changes not staged for commit' or 'Changed but no updated'. These are files that you have made changes to, but have not added to the tracking/staging area.
+>You may also see `Changes not staged for commit` or `Changed but no updated`. These are files that you have made changes to, but have not added to the tracking/staging area.
 
->Lastly, you may see 'Changes to be committed'. These are files that you have made changes to, and have added to the tracking/staging area.
+>Lastly, you may see `Changes to be committed`. These are files that you have made changes to, and have added to the tracking/staging area.
 
 
 ### Tracking/Staging Files
@@ -62,12 +62,12 @@ _git add ._ <br>
 _git add -A_ <br>
 _git add --all_  <br>
 
->When working with multiple files, you can add them all to the staging area at one time using the -A or --all options. The _git add ._ command does the same thing, it will stage all new and modified.
+>When working with multiple files, you can add them all to the staging area at one time using the `-A` or `--all` options. The `git add .` command does the same thing, it will stage all new and modified.
 
 _git reset_ <br>
 _git reset "file"_
 
->If you want to reverse the process you just did (unstage files) then use the command above. You can modify files that have already been staged, when running a _git status_ they will show up as modified. After the file is unstaged, you will need to re add it to staging using _git add "file"_.    
+>If you want to reverse the process you just did (unstage files) then use the command above. You can modify files that have already been staged, when running a `git status` they will show up as modified. After the file is unstaged, you will need to re add it to staging using `git add "file"`.    
 
     Example: git reset README
              Unstaged changes after reset:
@@ -77,12 +77,12 @@ _git reset ._
 >Again, you can use the "." to signify that you want to unstage all currently staged files.
 
 _git reset --hard_ 
->The command _git reset_ by itself does not undo any modifications to the file contents. It simply removes them from Git's staging area. If you want to roll back changes to the file contents, this can be done using the _git reset --hard_ option.
+>The command `git reset` by itself does not undo any modifications to the file contents. It simply removes them from Git's staging area. If you want to roll back changes to the file contents, this can be done using the `git reset --hard` option.
 
 ### Committing
 
 _git commit_
->Once a file or file(s) have been added to the staging location, they are ready to be committed so Git can track the changes. 
+Once a file or file(s) have been added to the staging location, they are ready to be committed so Git can track the changes. 
 
      Example: git commit -m "my example message"
               [Master] my example message
